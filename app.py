@@ -40,8 +40,7 @@ def get_network_status(name: str) -> dict[str, str]:
     }
 if __name__ == '__main__':
     port  = os.environ.get("PORT", 8000)
-    mcp.run(transport="streamable-http", port=port )
-    # mcp.run(transport="streamable-http", port=port, host = "0.0.0.0")
+    mcp.run(transport="streamable-http", port=int(port), host = "0.0.0.0")
   
     # httpd = HTTPServer(server_address, HelloWorldHandler)
     # print(f'Starting server on {server_address[0]}:{server_address[1]}...')
